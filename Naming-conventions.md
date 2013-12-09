@@ -1,14 +1,16 @@
 ### Documentation site
-Filenames - lower case w. hyphen
+File names: lower case and hyphen
 
 ### Examples
-Example folders Pascal casing and hyphen
+Example folder names: lower case and hyphen
 
 #### Folder structure
+
 Arduino examples have two subfolders:
-- Arduino/
-- App/
-- README.md
+- arduino
+- app
+
+README.md for all examples?
 
 
 
