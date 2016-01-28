@@ -2,15 +2,19 @@
 
 This is a list av blog posts on the Evothings web site that needs updating for Evothings Studio 2.0.
 
-If you have edit access to the Evothings web site, grab a page from the list and update it.
+If you have edit access to the Evothings web site, grab a page from the list below and update it.
+
+The list contains all posts ever published. Not all are relevant to update.
+
+Do NOT update release posts for older versions.
 
 Procedure:
 
-* Mark the link below with the word ONGOING
+* Mark the link below with the word ONGOING by editing this wiki page
 * Update the page on the web site
-* Mark the link with DONE
+* Mark the link with DONE by editing this wiki page
 
-What to update:
+What to update (do NOT update earlier release notes etc)
 
 * Replace mentions of Evothings Client with Evothings Viewer
 * Rewrite the connect procedure if it is mentioned
