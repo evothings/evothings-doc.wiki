@@ -89,48 +89,19 @@ What to update:
 * https://evothings.com/using-google-charts-in-your-app-to-visualise-data-from-parse-iot-cloud/
 * https://evothings.com/motion-sensor-sms-alert-app-for-nerds-and-bikers/
 * https://evothings.com/pushing-sensor-data-onto-amazon-aws-from-scratch-in-15-minutes/
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
-
+* https://evothings.com/develop-your-iot-app-using-ionic-framework-and-evothings-studio/
+* https://evothings.com/how-to-connect-your-phone-to-your-esp8266-module/
+* https://evothings.com/controlling-a-javascript-game-on-your-phone-from-the-arduino/
+* https://evothings.com/detecting-eddystone-beacons-in-javascript-made-easy/
+* https://evothings.com/finalizing-an-evothings-app-for-store-submission-phonegap-build/
+* https://evothings.com/no-more-iot-tears-how-to-upgrade-the-arduino-wifi-shield-painlessly-from-a-mac/
+* https://evothings.com/eddystone-bluetooth-beacons-are-getting-smarter/
+* https://evothings.com/listing-arduino-sd-file-names-with-evothings-and-ionic/
+* https://evothings.com/hybrid-development-for-bridging-the-bluetooth-fragment-gap/
+* https://evothings.com/announcing-evothings-2-0-beta-2-released/
+* https://evothings.com/iot-business-opportunities-eddystone-evothings/
+* https://evothings.com/using-the-particle-photon-as-a-wireless-game-controller/
+* https://evothings.com/fun-holiday-project-how-to-make-a-sensor-enabled-mobile-app-together-with-your-kids/
+* https://evothings.com/evothings-phoenix-neato/
+* https://evothings.com/evothings-does-mqtt-with-bluemix/
+* https://evothings.com/evothings-does-mqtt-with-vernemq-or-emqtt/
