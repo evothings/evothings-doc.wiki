@@ -106,6 +106,6 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/iot-business-opportunities-eddystone-evothings/
 * https://evothings.com/using-the-particle-photon-as-a-wireless-game-controller/
 * https://evothings.com/fun-holiday-project-how-to-make-a-sensor-enabled-mobile-app-together-with-your-kids/
-* https://evothings.com/evothings-phoenix-neato/
-* https://evothings.com/evothings-does-mqtt-with-bluemix/
-* https://evothings.com/evothings-does-mqtt-with-vernemq-or-emqtt/
+* DONE https://evothings.com/evothings-phoenix-neato/
+* DONE https://evothings.com/evothings-does-mqtt-with-bluemix/
+* DONE https://evothings.com/evothings-does-mqtt-with-vernemq-or-emqtt/
