@@ -22,5 +22,115 @@ What to update:
 
 ## Pages
 
+* https://evothings.com/moving-day/
+* https://evothings.com/evothings-joins-the-swedish-m2m-services-enablers/
+* https://evothings.com/shift-hackathon-brought-reseachers-and-hackers-together/
+* https://evothings.com/evothings-at-sp-technical-research-institute-of-sweden/
+* https://evothings.com/evothings-studio-for-mobile-iot-development-released/
+* https://evothings.com/easy-application-development-for-the-internet-of-things/
+* https://evothings.com/magic-stone-make-mobile-iot-applications-using-the-ti-sensortag-in-javascript/
+* https://evothings.com/controlling-a-toy-car-with-evothings-and-raspberry-pi/
+* https://evothings.com/will-fragmentation-of-standards-only-hinder-the-true-potential-of-the-iot-industry/
+* https://evothings.com/evothings-hacknight-part1/
+* https://evothings.com/evothings-hacknight-part2/
+* https://evothings.com/guest_magnus_melander_and_iot_industry/
+* https://evothings.com/evothings-studio-now-with-integrated-support-for-ibeacons/
+* https://evothings.com/how-open-source-initiatives-can-influence-the-internet-of-things/
+* https://evothings.com/lets-just-put-everything-in-the-cloud-doesnt-always-work/
+* https://evothings.com/diy-arduino-beacons/
+* https://evothings.com/faster-prototyping-important-as-things-get-more-connected-advances-in-iot-development/
+* https://evothings.com/hybrid-app-development-made-fast/
+* https://evothings.com/is-it-possible-to-secure-micro-controllers-used-within-iot/
+* https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/
+* https://evothings.com/android-rocks-stockholm/
+* https://evothings.com/diy-camera-control-on-your-smartphone-via-an-arduino-uno-ble-shield/
+* https://evothings.com/software-just-made-hardware-dance/
+* https://evothings.com/ble-app-development-explained/
+* https://evothings.com/shellshock-exactly-what-is-the-impact-to-iot/
+* https://evothings.com/arduino-ble-quick-walk-through/
+* https://evothings.com/getting-started-with-evothings-studio-in-90-seconds/
+* https://evothings.com/how-to-make-an-app-for-remote-controlling-an-elevator-part-1/
+* https://evothings.com/weekly-riot-41-our-reflections-on-the-internet-of-things/
+* https://evothings.com/how-to-make-an-app-for-remote-controlling-an-elevator-part-2/
+* https://evothings.com/blink-a-led-on-the-intel-edison-dev-board-using-your-smartphone/
+* https://evothings.com/iot-security-are-we-going-about-it-the-right-way/
+* https://evothings.com/evothings-at-one-day-of-iot-in-oslo/
+* https://evothings.com/watchdog-timers-how-to-reduce-power-usage-in-your-arduino-projects/
+* https://evothings.com/connecting-your-phone-to-the-lightblue-bean/
+* https://evothings.com/evothings-finalists-in-eit-ict-labs-challenge/
+* https://evothings.com/workshop-on-real-estate-automation-at-sp/
+* https://evothings.com/mobilize-your-business-with-evothings/
+* https://evothings.com/4-easy-steps-to-create-a-mobile-app-for-controlling-the-rfduino/
+* https://evothings.com/evothings-secure-on-winners-podium-at-iot-idea-challenge/
+* https://evothings.com/evothings-studio-1-0-0/
+* https://evothings.com/making-a-mobile-app-in-javascript-for-the-nordic-semiconductor-nrf51822-evaluation-kit/
+* https://evothings.com/evothings-invited-speaker-ktc-control/
+* https://evothings.com/writing-your-first-mobile-application-for-the-bluno-micro-controller-by-dfrobot/
+* https://evothings.com/evothings-studio-1-1-0/
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 
