@@ -67,28 +67,28 @@ What to update:
 * https://evothings.com/evothings-invited-speaker-ktc-control/
 * https://evothings.com/writing-your-first-mobile-application-for-the-bluno-micro-controller-by-dfrobot/
 * https://evothings.com/evothings-studio-1-1-0/
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* https://evothings.com/how-to-develop-beacon-apps-in-javascript-with-evothings-studio-and-estimote/
+* https://evothings.com/how-to-get-started-with-estimote-beacon-mobile-app-development-in-5-minutes/
+* https://evothings.com/cordova-starter-kit/
+* https://evothings.com/estimote-starter-kit/
+* https://evothings.com/getting-started-with-mbed-arms-new-iot-platform-and-the-nordic_semiconductor-nrf51-dk/
+* https://evothings.com/announcing-the-release-of-evothings-studio-1-1-3/
+* https://evothings.com/estimote-nearables-starter-kit/
+* https://evothings.com/embedded-conference-scandinavia-syd/
+* https://evothings.com/create-your-own-mobile-application-for-the-mediatek-linkit-one/
+* https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/
+* https://evothings.com/how-to-make-a-mobile-iot-app-for-the-facebook-parse-data-cloud/
+* https://evothings.com/how-to-use-an-arduino-ethernet-shield-with-the-nordic-semiconductor-nrf51-dk/
+* https://evothings.com/how-to-turn-a-nordic-semiconductor-nrf51-dk-into-a-discoverable-beacon-using-mbed/
+* https://evothings.com/evothings-studio-1-2-officially-released/
+* https://evothings.com/ti-sensortag-starter-kit/
+* https://evothings.com/using-extra-cordova-plugins-with-evothings-studio/
+* https://evothings.com/javascript-tutorial-for-iot-apps-how-to-structure-your-code/
+* https://evothings.com/5-reasons-to-keep-your-eyes-open-for-eddystone-beacons/
+* https://evothings.com/how-to-control-the-mediatek-linkit-connect-7681-using-a-diy-mobile-application/
+* https://evothings.com/using-google-charts-in-your-app-to-visualise-data-from-parse-iot-cloud/
+* https://evothings.com/motion-sensor-sms-alert-app-for-nerds-and-bikers/
+* https://evothings.com/pushing-sensor-data-onto-amazon-aws-from-scratch-in-15-minutes/
 * 
 * 
 * 
