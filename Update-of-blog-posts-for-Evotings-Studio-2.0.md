@@ -10,7 +10,7 @@ Do NOT update release posts for older versions.
 
 Procedure:
 
-* Mark the link below with the word ONGOING by editing this wiki page
+* Mark the link below with your name by editing this wiki page
 * Update the page on the web site
 * Mark the link with DONE by editing this wiki page
 
