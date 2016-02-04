@@ -21,8 +21,10 @@ What to update (do NOT update earlier release notes etc)
 * Remove references to WiFi client isolation problems if mentioned
 * Update screenshots when needed
 * Look for other specific details and instructions that need to be updated to work with 2.0
+* Any references to GitHub user "divineprog" should be replaced with "mikaelkindborg". Preferably demo apps should be moved to the new repo evothings/evothings-demos. Demo apps should also be tested and updated if needed.
+* Add this to the beginning of the post if appropriate: `<strong>New: Updated for Evothings Studio 2.0.</strong>`
 
-(extend/modify above list as needed)
+(Extend/modify above list as needed.)
 
 ## Pages
 
