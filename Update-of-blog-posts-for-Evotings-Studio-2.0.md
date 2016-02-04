@@ -12,7 +12,7 @@ Procedure:
 
 * Mark the link below with your name by editing this wiki page
 * Update the page on the web site
-* Mark the link with DONE by editing this wiki page
+* Mark the link with DONE by editing this wiki page (leave your name to make it possible to ask questions later on)
 
 What to update (do NOT update earlier release notes etc)
 
