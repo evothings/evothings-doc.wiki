@@ -32,7 +32,7 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/evothings-at-sp-technical-research-institute-of-sweden/
 * https://evothings.com/evothings-studio-for-mobile-iot-development-released/
 * https://evothings.com/easy-application-development-for-the-internet-of-things/
-* https://evothings.com/magic-stone-make-mobile-iot-applications-using-the-ti-sensortag-in-javascript/
+* MICKE https://evothings.com/magic-stone-make-mobile-iot-applications-using-the-ti-sensortag-in-javascript/
 * https://evothings.com/controlling-a-toy-car-with-evothings-and-raspberry-pi/
 * https://evothings.com/will-fragmentation-of-standards-only-hinder-the-true-potential-of-the-iot-industry/
 * https://evothings.com/evothings-hacknight-part1/
@@ -41,18 +41,18 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/evothings-studio-now-with-integrated-support-for-ibeacons/
 * https://evothings.com/how-open-source-initiatives-can-influence-the-internet-of-things/
 * https://evothings.com/lets-just-put-everything-in-the-cloud-doesnt-always-work/
-* https://evothings.com/diy-arduino-beacons/
+* MICKE https://evothings.com/diy-arduino-beacons/
 * https://evothings.com/faster-prototyping-important-as-things-get-more-connected-advances-in-iot-development/
-* https://evothings.com/hybrid-app-development-made-fast/
+* MICKE https://evothings.com/hybrid-app-development-made-fast/
 * https://evothings.com/is-it-possible-to-secure-micro-controllers-used-within-iot/
-* https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/
-* https://evothings.com/android-rocks-stockholm/
+* MICKE https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/
+* MICKE https://evothings.com/android-rocks-stockholm/
 * https://evothings.com/diy-camera-control-on-your-smartphone-via-an-arduino-uno-ble-shield/
 * https://evothings.com/software-just-made-hardware-dance/
-* https://evothings.com/ble-app-development-explained/
+* MICKE https://evothings.com/ble-app-development-explained/
 * https://evothings.com/shellshock-exactly-what-is-the-impact-to-iot/
-* https://evothings.com/arduino-ble-quick-walk-through/
-* https://evothings.com/getting-started-with-evothings-studio-in-90-seconds/
+* MICKE https://evothings.com/arduino-ble-quick-walk-through/
+* MICKE https://evothings.com/getting-started-with-evothings-studio-in-90-seconds/
 * https://evothings.com/how-to-make-an-app-for-remote-controlling-an-elevator-part-1/
 * https://evothings.com/weekly-riot-41-our-reflections-on-the-internet-of-things/
 * https://evothings.com/how-to-make-an-app-for-remote-controlling-an-elevator-part-2/
@@ -73,22 +73,23 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/evothings-studio-1-1-0/
 * https://evothings.com/how-to-develop-beacon-apps-in-javascript-with-evothings-studio-and-estimote/
 * https://evothings.com/how-to-get-started-with-estimote-beacon-mobile-app-development-in-5-minutes/
-* https://evothings.com/cordova-starter-kit/
+* MICKE https://evothings.com/cordova-starter-kit/
 * https://evothings.com/estimote-starter-kit/
+* MICKE https://evothings.com/evothings-studio-starter-kit/
 * https://evothings.com/getting-started-with-mbed-arms-new-iot-platform-and-the-nordic_semiconductor-nrf51-dk/
 * https://evothings.com/announcing-the-release-of-evothings-studio-1-1-3/
 * https://evothings.com/estimote-nearables-starter-kit/
 * https://evothings.com/embedded-conference-scandinavia-syd/
 * https://evothings.com/create-your-own-mobile-application-for-the-mediatek-linkit-one/
-* https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/
+* MICKE https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/
 * https://evothings.com/how-to-make-a-mobile-iot-app-for-the-facebook-parse-data-cloud/
 * https://evothings.com/how-to-use-an-arduino-ethernet-shield-with-the-nordic-semiconductor-nrf51-dk/
 * https://evothings.com/how-to-turn-a-nordic-semiconductor-nrf51-dk-into-a-discoverable-beacon-using-mbed/
 * https://evothings.com/evothings-studio-1-2-officially-released/
-* https://evothings.com/ti-sensortag-starter-kit/
-* https://evothings.com/using-extra-cordova-plugins-with-evothings-studio/
-* https://evothings.com/javascript-tutorial-for-iot-apps-how-to-structure-your-code/
-* https://evothings.com/5-reasons-to-keep-your-eyes-open-for-eddystone-beacons/
+* MICKE https://evothings.com/ti-sensortag-starter-kit/
+* MICKE https://evothings.com/using-extra-cordova-plugins-with-evothings-studio/
+* MICKE https://evothings.com/javascript-tutorial-for-iot-apps-how-to-structure-your-code/
+* MICKE https://evothings.com/5-reasons-to-keep-your-eyes-open-for-eddystone-beacons/
 * https://evothings.com/how-to-control-the-mediatek-linkit-connect-7681-using-a-diy-mobile-application/
 * https://evothings.com/using-google-charts-in-your-app-to-visualise-data-from-parse-iot-cloud/
 * https://evothings.com/motion-sensor-sms-alert-app-for-nerds-and-bikers/
@@ -96,16 +97,16 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/develop-your-iot-app-using-ionic-framework-and-evothings-studio/
 * https://evothings.com/how-to-connect-your-phone-to-your-esp8266-module/
 * https://evothings.com/controlling-a-javascript-game-on-your-phone-from-the-arduino/
-* https://evothings.com/detecting-eddystone-beacons-in-javascript-made-easy/
+* MICKE https://evothings.com/detecting-eddystone-beacons-in-javascript-made-easy/
 * https://evothings.com/finalizing-an-evothings-app-for-store-submission-phonegap-build/
 * https://evothings.com/no-more-iot-tears-how-to-upgrade-the-arduino-wifi-shield-painlessly-from-a-mac/
-* https://evothings.com/eddystone-bluetooth-beacons-are-getting-smarter/
+* MICKE https://evothings.com/eddystone-bluetooth-beacons-are-getting-smarter/
 * https://evothings.com/listing-arduino-sd-file-names-with-evothings-and-ionic/
 * https://evothings.com/hybrid-development-for-bridging-the-bluetooth-fragment-gap/
 * https://evothings.com/announcing-evothings-2-0-beta-2-released/
-* https://evothings.com/iot-business-opportunities-eddystone-evothings/
+* MICKE https://evothings.com/iot-business-opportunities-eddystone-evothings/
 * https://evothings.com/using-the-particle-photon-as-a-wireless-game-controller/
-* https://evothings.com/fun-holiday-project-how-to-make-a-sensor-enabled-mobile-app-together-with-your-kids/
+* MICKE https://evothings.com/fun-holiday-project-how-to-make-a-sensor-enabled-mobile-app-together-with-your-kids/
 * DONE https://evothings.com/evothings-phoenix-neato/
 * DONE https://evothings.com/evothings-does-mqtt-with-bluemix/
 * DONE https://evothings.com/evothings-does-mqtt-with-vernemq-or-emqtt/
