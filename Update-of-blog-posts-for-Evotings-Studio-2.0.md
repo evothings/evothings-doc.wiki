@@ -21,7 +21,7 @@ What to update (do NOT update earlier release notes etc)
 * Remove references to WiFi client isolation problems if mentioned
 * Update screenshots when needed
 * Look for other specific details and instructions that need to be updated to work with 2.0
-* Any references to GitHub user "divineprog" should be replaced with "mikaelkindborg". Preferably demo apps should be moved to the new repo evothings/evothings-demos. Demo apps should also be tested and updated if needed.
+* Any references to GitHub user "divineprog" should be replaced with "mikaelkindborg". Preferably demo apps should be moved to the new repo evothings/evothings-demos. Demo apps should also be tested and updated if needed. Add a link after the blog post URL to any demo app that should be moved evothings-demos.
 * Add this to the beginning of the post if appropriate: `<strong>New: Updated for Evothings Studio 2.0.</strong>`
 
 (Extend/modify above list as needed.)
@@ -47,7 +47,7 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/faster-prototyping-important-as-things-get-more-connected-advances-in-iot-development/
 * MICKE https://evothings.com/hybrid-app-development-made-fast/
 * https://evothings.com/is-it-possible-to-secure-micro-controllers-used-within-iot/
-* DONE MICKE https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/
+* DONE MICKE https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/ Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2014/iBeaconDemo
 * MICKE https://evothings.com/android-rocks-stockholm/
 * https://evothings.com/diy-camera-control-on-your-smartphone-via-an-arduino-uno-ble-shield/
 * https://evothings.com/software-just-made-hardware-dance/
@@ -83,7 +83,7 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/estimote-nearables-starter-kit/
 * https://evothings.com/embedded-conference-scandinavia-syd/
 * https://evothings.com/create-your-own-mobile-application-for-the-mediatek-linkit-one/
-* DONE MICKE https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/
+* DONE MICKE https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/ Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2015/cordova-ibeacon
 * https://evothings.com/how-to-make-a-mobile-iot-app-for-the-facebook-parse-data-cloud/
 * https://evothings.com/how-to-use-an-arduino-ethernet-shield-with-the-nordic-semiconductor-nrf51-dk/
 * https://evothings.com/how-to-turn-a-nordic-semiconductor-nrf51-dk-into-a-discoverable-beacon-using-mbed/
