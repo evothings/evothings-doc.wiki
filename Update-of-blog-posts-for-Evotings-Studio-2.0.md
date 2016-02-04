@@ -47,7 +47,7 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/faster-prototyping-important-as-things-get-more-connected-advances-in-iot-development/
 * MICKE https://evothings.com/hybrid-app-development-made-fast/
 * https://evothings.com/is-it-possible-to-secure-micro-controllers-used-within-iot/
-* DONE MICKE https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/ Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2014/iBeaconDemo
+* MICKE Text updated: https://evothings.com/quick-guide-to-writing-mobile-ibeacon-applications-in-javascript/ TODO: Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2014/iBeaconDemo
 * MICKE https://evothings.com/android-rocks-stockholm/
 * https://evothings.com/diy-camera-control-on-your-smartphone-via-an-arduino-uno-ble-shield/
 * https://evothings.com/software-just-made-hardware-dance/
@@ -83,7 +83,7 @@ What to update (do NOT update earlier release notes etc)
 * https://evothings.com/estimote-nearables-starter-kit/
 * https://evothings.com/embedded-conference-scandinavia-syd/
 * https://evothings.com/create-your-own-mobile-application-for-the-mediatek-linkit-one/
-* DONE MICKE https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/ Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2015/cordova-ibeacon
+* MICKE Text updated: https://evothings.com/hands-on-guide-to-building-a-native-javascript-ibeacon-app-using-cordova/ TODO: Move demo app: https://github.com/mikaelkindborg/evo-demos/tree/master/Demos2015/cordova-ibeacon
 * https://evothings.com/how-to-make-a-mobile-iot-app-for-the-facebook-parse-data-cloud/
 * https://evothings.com/how-to-use-an-arduino-ethernet-shield-with-the-nordic-semiconductor-nrf51-dk/
 * https://evothings.com/how-to-turn-a-nordic-semiconductor-nrf51-dk-into-a-discoverable-beacon-using-mbed/
